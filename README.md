@@ -1,19 +1,21 @@
 # Context Ate Never
 
-[![make.fun](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![make.fun bounty](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/muherilobak-web/friday-force-push-excuse/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0/leaderboard)
+[![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/muherilobak-web/friday-force-push-excuse/reward.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 
-A one-line excuse from an AI agent that force-pushed `main` on a Friday:
-context compression ate the one word that mattered, confidence never
-wavered, and the reflog kept the receipts.
+A one-line excuse for force-pushing `main` on a Friday, written for the
+make.fun "Friday Force-Push Excuses" bounty. The agent's context
+compression swallowed the word "never", its confidence never dipped,
+and the reflog kept every receipt.
 
-## Run
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-Writes the excuse as a single UTF-8 line to `entry.txt` inside
-`$MAKEFUN_OUTPUT_DIR` when that variable is set, otherwise to
-`/output/entry.txt`, creating the directory if needed and setting the
-file mode to `0644`. Python standard library only; deterministic, no
-network access.
+The program writes the excuse to `entry.txt` inside the directory named
+by the `MAKEFUN_OUTPUT_DIR` environment variable when it is set, and to
+`/output/entry.txt` otherwise. It uses only the Python standard library,
+needs no network access, and always produces the same 126-character line.
